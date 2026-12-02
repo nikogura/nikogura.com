@@ -211,6 +211,43 @@ Key custody is a real fork. The low-friction path is a [Vault/OpenBao](/blog/man
 
 Two more invariants. **Separate the capabilities:** the provenance key and the SBOM key are *different* keys, so no single compromise forges both; and the parts that merely *move* code — the source fetch, the admission gate — hold no signing key at all. And an HSM stops key *extraction*, not a spoofed connection to the signer, so pair whichever custody you pick with short-lived signer credentials, mTLS, and a transparency log of every signing operation.
 
+### Don't Trust the Build — Re-Derive the Subject
+
+Go back to the subject. We made it the *publish* step's measurement, not the build's, so a compromised build can't forge its own subject. Good — but notice that publish is now a single leg whose single word fixes exactly what the proctor will sign. Trust it blindly and you have only moved the forgery one step down: a publish leg that pushes one image and reports a *different* digest — through compromise, a mutated push, or an honest bug — gets *valid* provenance signed for an artifact nobody honestly built. And the verify-at-use gate will not save you here. A signature is over whatever digest it is over; a well-formed signature plus well-formed provenance over a *substituted* digest passes admission perfectly clean, because the lie is self-consistent. Nothing downstream can see it. The only place to catch it is before the ink dries.
+
+So don't trust that leg either. Re-derive the subject, and refuse to sign unless an *independent* leg agrees.
+
+A separate step — holding, crucially, **no registry push credential and no signing key**, so it can verify but can neither push nor forge — re-assembles the image a second time from the same declared inputs (the hermetic binary plus the pinned-base recipe), with the same reproducible builder, `--no-push`, and recomputes the digest. Identical pinned inputs through a deterministic build yield an identical digest, so the honest case matches to the bit. It compares what it re-derived against what publish reported. Match: proceed. Mismatch: the run dead-stops — loud, fatal, and *before the signer ever runs.*
+
+```yaml
+# the re-derivation leg: no push credential, no signing key — it can verify, not forge.
+- name: verify-digest
+  runAfter: [publish]                       # publish has pushed and reported a digest
+  taskRef: { name: verify-digest }
+  params:
+    - { name: presented-digest, value: "$(tasks.publish.results.IMAGE_DIGEST)" }
+# and the signers do not fire until the re-derivation has agreed:
+- { name: sign-slsa, runAfter: [publish, verify-digest] }
+- { name: sign-sbom, runAfter: [sbom, verify-digest] }
+```
+
+```bash
+# re-assemble the SAME declared inputs with the SAME reproducible builder, --no-push,
+# and recompute the digest — identical pinned inputs produce an identical digest.
+/kaniko/executor --reproducible --no-push --context "dir://$WS" \
+  --dockerfile "$WS/Dockerfile" --destination "$IMAGE" --digest-file /tmp/recomputed
+
+# the dead-stop: what publish pushed MUST equal what an independent leg re-derives.
+[ "$(cat /tmp/recomputed)" = "$PRESENTED_DIGEST" ] || {
+  echo "FATAL: published digest != reproducible re-derivation — NOTHING SIGNED" >&2
+  exit 1
+}
+```
+
+Two things come free from this. First, the subject the proctor signs is no longer any one leg's unilateral claim; it is a value two legs independently arrived at, and the leg that *can* push is no longer the sole authority on what gets blessed. That is **capability separation** doing the work — the checker's power to push and to sign was deliberately withheld, so it has nothing to gain by lying and nothing to lie *with*. Second, it turns reproducibility from a property you *assert in a README* into one the pipeline *proves on every single run:* if a toolchain bump or a dependency quietly breaks determinism, the build fails closed instead of shipping an artifact you have *called* reproducible that no longer is.
+
+Be honest about the ceiling, though. This leg runs on the same cluster as the one it checks, so what it buys is capability separation, not adversarial independence: subvert the whole cluster and you can delete the leg or make its comparison lie. The genuinely independent version — N rebuilders on infrastructure I do not control, one honest one settling any dispute — is the next section. This in-pipeline gate is the cheap, always-on dress rehearsal for it: ground truth re-derived on every build, and nothing signed until the rebuild agrees.
+
 ### Reproducible Builds: The Keystone
 
 Everything above still ends at trusting an oracle. This is the only layer that doesn't — the reason the last section called reproducibility the real prize.
