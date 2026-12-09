@@ -27,7 +27,7 @@ seo:
 
 ### [KATN Solutions](https://katn-solutions.io) | Founder & Principal Consultant | Mar 2025 - Present
 
-- Founded an infrastructure, security, and DevOps consulting practice; lead an enterprise client's SRE team in a director-level engagement, owning SRE, release engineering, DevOps, and infrastructure across a hybrid multi-cloud and bare-metal platform, hands-on
+- Founded an infrastructure, security, and DevOps consulting practice; lead an enterprise client's SRE and Release Engineering teams in a dual-director engagement — managing both teams, leading incident command, and fielding the largest single share of frontline SRE support — while owning SRE, release engineering, DevOps, and infrastructure across a hybrid multi-cloud and bare-metal platform, hands-on
 
 - Authored a growing, self-service body of organization-wide production-readiness standards — the bar a workload meets before SRE accepts operational responsibility: observability, CI/quality gates, resilience, and tested disaster recovery — and stood up a role-based Incident Management (IMS) practice with Rootly paging and runbook-driven actionable alerts, proven live through a production cloud incident
 
@@ -39,9 +39,9 @@ seo:
 
 - Built deterministic FluxCD + strict GitOps + Crossplane platforms as a repeatable standard, designed and led the migration of AWS resource management onto them and the move from fragmented long-lived AWS access to centralized IAM Identity Center (SSO); built org-wide CloudTrail audit dashboards and retired AWS Detective (~$120k/year saved); and diagnosed runaway cloud data-transfer costs, architecting the fix by rationalizing the data paths and service-to-service routing to cut cost and improve latency
 
-- Built Kubernetes operators that spin up a complete, isolated environment on demand — a whole private world for the life of a test, demo, or trial migration — which then auto-expires and tears itself down completely, so it costs only while it's in use and never leaves stray resources quietly running up the bill. Designed to run the same way anywhere — public cloud, private cloud, on-prem, and fully airgapped — and being productized across all of them
+- Built Kubernetes operators that spin up a complete, isolated environment on demand — a whole private world for the life of a test, demo, or trial migration — which then auto-expires and tears itself down completely, so it costs only while it's in use and never leaves stray resources quietly running up the bill. Designed to run the same way anywhere — public cloud, private cloud, on-prem, and fully airgapped — and being productized across all of them. A companion operator for the client's flagship product delivers three strategic outcomes from one codebase — reproducible local development, the product's full Kubernetes migration, and the company's private-cloud offering — built near-single-handedly
 
-- Operate a parallel-agent delivery model — ~5–6 AI agents running concurrently, every workday, across platform build, migration, code review, incident forensics, and documentation — compounding to on the order of ~139 agent-session-hours of work per calendar day (concurrent session-time, not wall-clock), multiplying one operator's throughput to a team's
+- Operate a parallel-agent delivery model — ~5–6 AI agents running concurrently, every workday, across platform build, migration, code review, incident forensics, and documentation — compounding to on the order of ~139 agent-session-hours of work per calendar day (concurrent session-time, not wall-clock), multiplying one operator's throughput to a team's — borne out on the delivery side: one 8-month window shipped scope an external consulting shop would staff at 4–6 engineers, concurrent with managing two teams, incident command, and frontline support
 
 ### [Terrace](https://app.terrace.fi) | Director of Infrastructure and Security, promoted to CIO | Jun 2023 - Mar 2025
 
