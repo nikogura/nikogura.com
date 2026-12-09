@@ -2,142 +2,124 @@
 title: Resume
 seo:
   title: Nik Ogura - Resume
-  description: Distinguished Engineer with 25+ years in distributed systems, platform engineering, and infrastructure automation.
+  description: Executive engineering leader and hands-on builder with 27+ years in platform engineering, security, and infrastructure automation.
 ---
 
 ## Professional Summary
 
-- **Distinguished Engineer and Founder of [KATN Solutions](https://katn-solutions.io) with 25+ years of experience in distributed systems, platform engineering, and infrastructure automation** across fintech, cryptocurrency, enterprise technology, and financial services, with deep expertise in Kubernetes, multi-cloud architecture (AWS, GCP, Azure, bare-metal), and modern cloud-native systems
+- **Executive engineering leader and hands-on builder — Director of Infrastructure and Security, promoted to CIO, and Founder of [KATN Solutions](https://katn-solutions.io) — with 27+ years in technology**, across fintech, cryptocurrency, healthcare, and financial services. Built and led infrastructure, platform, security, SRE and DevOps organizations while staying credible in the code, the dashboards, the incident channels, and the test suites.
 
-- **Platform Engineering and Distributed Systems Expert** specializing in multi-cloud Kubernetes infrastructure, real-time data processing systems, and cost optimization at scale — achieving 76% infrastructure cost reductions, 100x observability cost savings, and architecting platforms processing millions of cryptocurrency market data events daily across federated clusters. Over $1.2M in annual savings.
+- **Platform & Cloud Architecture** — multi-cloud Kubernetes across AWS, GCP, Azure, and bare-metal, built on deterministic GitOps as a repeatable standard. Built bare-metal Kubernetes from the hardware up — reconciled fleet-wide from a cloud control plane — and a private OpenStack cloud for Apple on bare metal. Drove capital efficiency eliminating $1.2M+ in annual recurring costs and a 76% infrastructure cost reduction — enterprise-grade capability on a startup budget.
 
-- **Security and Compliance Leader** with track record founding security teams, implementing enterprise WAF systems protecting global user bases, designing PCI DSS compliant payment infrastructure, achieving FedRamp authorization automation, and responding to critical security incidents including insider threat forensic recovery with zero data loss
+- **Reliability & Operations** — authored multiple organizations' production-readiness gates covering observability, quality, resilience, performance, and disaster recovery. Built federated open-source observability at 2M+ events a day and led IMS-based incident response across organizations. At one, a former executive with privileged access seized the company's source-control org and production data and locked everyone out — directed the forensic response and rebuilt production from secured backups in hours, with zero customer data loss and the zero-trust architecture, designed for exactly this, holding under live attack from the ultimate insider threat.
 
-- **Technical Innovator and Open Source Contributor** creating production-grade tools including AI-powered diagnostic systems achieving 85% MTTR reduction, self-updating binary distribution systems (listed in awesome-go), Kubernetes operators, and authentication systems — with multiple projects adopted across organizations
+- **Quality & Delivery Engineering** — designed and taught automated testing programs (unit, integration, acceptance, TDD, BDD) and established continuous acceptance testing that proves the running system matches intent. Built AI-assisted diagnostics cutting MTTR 85% and DORA delivery metrics that replace subjective debate with evidence.
 
-- **Engineering Leader and Educator** building and managing globally distributed teams across five continents, establishing engineering standards and hiring systems, strict GitOps and BDD for code, configuration, and infrastructure, and delivering technical training in security, DevOps, and software development practices throughout career
+- **Engineering Standards & Discipline** — authored the standards organizations run on: coding standards across multiple languages, Kubernetes and GitOps, documentation, and security and third-party-risk frameworks — for both human engineers and the AI coding agents now writing production code. Wrote custom linters that enforce them, published canonical engineering and documentation standards, and author the 55+-article [engineering blog](/blog) on this very site — GitOps, observability, incident management, security, supply-chain integrity, Go design, testing discipline, hiring, and engineering culture, distilled from 27 years of practice.
+
+- **Security & Compliance** — founded security teams, ran U.S. Bank's web-perimeter security over five years with zero breaches, and automated the FedRAMP compliance that qualified an AWS service for U.S. federal government use. Built the controls hands-on — HashiCorp Vault, KMS/HSM key management, PKI, Zero-Trust, and passwordless identity — and treated SOC 2, PCI, FedRAMP, and HIPAA as one compliance-as-code discipline where audit evidence is generated automatically by continuous tests, not hand-assembled at audit time.
+
+- **Engineering Leadership & Board Partnership** — built and led a globally distributed engineering organization, designed the hiring and onboarding system, and mentored engineers into leadership, including one now a CTO. Briefed directors on posture, readiness, cost, benefit, and limits of options and directions in plain terms non-technical audiences can understand.
+
+- **Deep Technical Build & AI** — re-architected a flagship platform to produce results in as little as microseconds with a 100x increase in capacity, and designed a distributed data-curation platform for the world's cryptocurrency pairs in near real-time (4.1M+ entities). Shipped production AI tooling (agent skills, MCP, RAG) and authored 50+ open-source projects, two listed in awesome-go.
 
 ## Experience
 
 ### [KATN Solutions](https://katn-solutions.io) | Founder & Principal Consultant | Mar 2025 - Present
 
-- Founded infrastructure, security, and DevOps consulting practice delivering enterprise-grade systems to startups and growing companies — architect, build, train, and hand off
+- Founded an infrastructure, security, and DevOps consulting practice; lead an enterprise client's SRE team in a director-level engagement, owning SRE, release engineering, DevOps, and infrastructure across a hybrid multi-cloud and bare-metal platform, hands-on
 
-- Expert consulting that architects systems, establishes engineering standards, and trains teams to own them — enterprise-grade infrastructure without ongoing senior engineering costs
+- Authored a growing, self-service body of organization-wide production-readiness standards — the bar a workload meets before SRE accepts operational responsibility: observability, CI/quality gates, resilience, and tested disaster recovery — and stood up a role-based Incident Management (IMS) practice with Rootly paging and runbook-driven actionable alerts, proven live through a production cloud incident
 
-- Specializing in Kubernetes platform engineering, security architecture, observability, AI automation, and GitOps across AWS, GCP, Azure, and bare-metal environments
+- Designed a self-hosted SLSA L3 build platform (Tekton) as a written architecture, then operationalized and verified it in production — hermetic builds with per-leg egress isolation, SBOMs and provenance signed by owned keys and logged to a self-hosted transparency log, and fail-closed admission gates verifying signature, provenance, builder identity, transparency-log inclusion, and signed SBOM at the point of use — build integrity the organization owns end to end, with no public-Sigstore or vendor dependency
 
-### [Terrace](https://app.terrace.fi) | Director of Infrastructure and Security | Jun 2023 - Mar 2025
+- Built a body of reusable Terraform libraries with compliance and live-cloud acceptance testing — post-deploy tests that query the actual cloud to prove reality matches intent — treating compliance as continuous, machine-generated evidence (evidence-as-test-output) rather than an audit-week scramble
 
-- Re-architected flagship cryptocurrency trading platform in under 3 months, reducing latency from 600ms to microseconds and enabling 100x data capacity increase to meet market launch requirements
+- Delivered federated multi-cloud observability (Grafana, Prometheus, Thanos, Loki, Tempo) across AWS, bare-metal, and Kubernetes, and built AI-backed tooling computing DORA delivery metrics from Jira, GitLab, and Slack, replacing subjective debate with objective delivery measurement
 
-- Designed distributed data curation platform for cryptocurrency markets with sub-10ms change detection latency across 4.1M+ trading pairs, serving as core library adopted by 27+ services and eliminating over $500k in annual data costs
+- Built deterministic FluxCD + strict GitOps + Crossplane platforms as a repeatable standard, designed and led the migration of AWS resource management onto them and the move from fragmented long-lived AWS access to centralized IAM Identity Center (SSO); built org-wide CloudTrail audit dashboards and retired AWS Detective (~$120k/year saved); and diagnosed runaway cloud data-transfer costs, architecting the fix by rationalizing the data paths and service-to-service routing to cut cost and improve latency
 
-- Implemented AI-powered security and incident response automation using Claude, achieving 24/7 automated coverage, 80% reduction in manual triage, and 50% faster MTTR through Slack-integrated diagnostic bots
+- Built Kubernetes operators that spin up a complete, isolated environment on demand — a whole private world for the life of a test, demo, or trial migration — which then auto-expires and tears itself down completely, so it costs only while it's in use and never leaves stray resources quietly running up the bill. Designed to run the same way anywhere — public cloud, private cloud, on-prem, and fully airgapped — and being productized across all of them
 
-- Architected federated multi-cluster observability platform processing 2M+ WAF security events daily across multiple distributed Kubernetes clusters, reducing MTTR by 85% (30 minutes to 5 minutes) and automating 60-80% of routine diagnostics
+- Operate a parallel-agent delivery model — ~5–6 AI agents running concurrently, every workday, across platform build, migration, code review, incident forensics, and documentation — compounding to on the order of ~139 agent-session-hours of work per calendar day (concurrent session-time, not wall-clock), multiplying one operator's throughput to a team's
 
-- Established engineering standards and processes including strict GitOps and BDD for code, configuration, and infrastructure. Automated Acceptance Testing that distills "Customer Happiness" into signals a computer can measure.
+### [Terrace](https://app.terrace.fi) | Director of Infrastructure and Security, promoted to CIO | Jun 2023 - Mar 2025
 
-- Built and managed globally distributed engineering organization spanning five continents (North America, South America, Europe, Africa, India) with asynchronous-first communication and consistent quality standards
+- Briefed the board of directors on security posture and readiness — articulating what was in place, what was still needed, and the cost/benefit and limits of each option so non-technical directors could make informed risk decisions — and surfaced the absence of a QA function and its downstream impact on quality, release readiness, and security so the board could fund remediation
 
-- Architected multi-cloud hybrid Kubernetes platform spanning AWS, GCP, Azure, and bare-metal, achieving 76% cost reduction and 40% latency improvement while eliminating vendor lock-in through cloud-agnostic design
+- Designed and taught the organization's automated testing program (unit, integration, acceptance, TDD, BDD) and established continuous acceptance testing that distills "customer happiness" into a signal a computer can measure — verifying the contract (shape, types, content) continuously in production — and brought TDD and BDD discipline to infrastructure code, not just applications
 
-- Led forensic response to critical insider threat incident, executing complete asset recovery and system reconstruction within hours of total compromise with zero customer data loss, validating zero-trust architecture under adversarial conditions
+- Built AI-powered security and incident response (24/7 coverage, 80% less manual triage) on a federated multi-cluster observability platform processing 2M+ security events daily — 85% MTTR reduction, 60-80% of routine diagnostics automated — and led the company through a critical insider-threat incident that halted operations, directing forensic response and full recovery within hours with zero customer data loss
 
-- Achieved 100x reduction in monitoring costs by implementing Prometheus + Thanos federation replacing commercial SaaS observability solutions while improving visibility and MTTD. $120k annual costs eliminated.
+- Built and led a globally distributed engineering organization spanning five continents (async-first) with consistent quality standards, designed the contract-to-hire hiring and onboarding system, and mentored engineers into leadership, including one who has since become a CTO
 
-- Replaced AWS NAT Gateways with EC2-based solution using iptables, eliminating $120k+ annually in recurring costs while maintaining equivalent functionality and availability
+- Owned the flagship platform re-architecture under a sub-3-month deadline — cutting server-side trading pair discovery from 20 minutes to as low as 1 microsecond with a 100x data-capacity increase — and designed the distributed data-curation platform (4.1M+ trading pairs, sub-10ms change detection, adopted by 27+ services, $500k saved)
 
-- Designed bare-metal Talos Kubernetes clusters with LUKS full-disk encryption and custom Key Management System integrated with Hashicorp Vault, eliminating $120k-$240k yearly data egress costs through datacenter co-location
+- Built and operated a self-hosted Temporal durable-workflow platform (Kubernetes, hand-written Jsonnet + strict GitOps, PostgreSQL on the CloudNativePG operator, S3 workflow-history archival with lifecycle tiering) that application teams built the organization's financial workflows on — owning the platform end-to-end while product teams authored the workflows
 
-- Implemented comprehensive Infrastructure as Code with Terraform complete with compliance and acceptance tests managing multiple AWS accounts plus Azure resources, establishing GitOps workflow with cross-account IAM, OIDC providers, and production security controls
+- Set the multi-cloud platform strategy (AWS, GCP, Azure, bare-metal) that cut infrastructure spend 76% and eliminated vendor lock-in, and drove capital efficiency eliminating $1.2M+ in annual recurring costs (a ~$60k/month commercial-SaaS observability bill replaced by self-hosted open source, plus data-egress reduction) — enterprise-grade capability on a startup budget
+
+- Engineered the low-level systems layer of bare-metal Kubernetes clusters — LUKS full-disk encryption with Vault-backed KMS, a Cilium/eBPF data plane, LACP-bonded networking, and direct NVMe storage management, reconciled fleet-wide from a cloud control plane — and implemented comprehensive Terraform IaC with compliance and acceptance tests, so audits are a byproduct of the build rather than a fire drill
+
+- Ran Talos Kubernetes on both EC2 and bare metal and owned the CSI storage layer — the AWS EBS CSI driver for EBS-backed persistent volumes in the cloud and the local-path provisioner for local storage on bare metal — alongside MinIO object storage
 
 ### [Amazon Web Services](https://aws.amazon.com) | Systems Development Engineer, Senior DevOps Consultant | 2022 - 2023
 
-- Automated FedRamp compliance processes for Amazon Global Accelerator Federal government cloud systems, achieving 100% automation of compliance checks and 50% faster authorization with zero compliance violations
-
-- Developed Kubernetes Operators for Amazon WAF enabling declarative policy management, reducing WAF policy deployment time by 95% and achieving 100% Kubernetes-based management of AWS resources
+- Automated the FedRAMP-compliant server patching that qualified Amazon Global Accelerator for use by the U.S. federal government, and built Kubernetes Operators giving full declarative control of AWS WAF from a Custom Resource — GitOps-friendly infrastructure-as-code
 
 ### [Orion Labs](https://www.orionlabs.io) | Head of Infrastructure, Principal Engineer | 2020 - 2022
 
-- Built stand-alone, self-bootstrapping Kubernetes platform for SaaS, cloud-prem, on-prem, and air-gapped installations — customer described as "flawless" and "easiest, highest quality software installation we have ever seen"
+- Formally trained in Incident Management (IMS) by Jesse Robbins — who brought incident command out of emergency services and into IT, where it is known as IMS; ran the Chef-based production platform and incident-management game days to proactively test resilience and response, and built a self-bootstrapping Kubernetes platform for SaaS, cloud-prem, on-prem, and fully air-gapped installations — with Rook (Ceph on Kubernetes) for distributed storage, and air-gapped delivery under a DARPA grant — that a customer (Cisco) called "the easiest, highest quality software installation we have ever seen"
 
-- Solved thundering herd problem where MDM agents restarting device fleets overwhelmed AWS ALB auto-scaling, migrating to NLB with Layer 7 switching in Kubernetes ingress controllers to handle massive traffic spikes
-
-- Built COVID epidemiological contact tracing system for Massachusetts Bay Transit Authority (MBTA) using voice bot-enabled platform with real-time location tracking and privacy-preserving historical contact identification
-
-- Developed Voice Bot Framework enabling voice-driven automation on Orion PTT platform, creating new product capability supporting customer voice automation use cases
+- Isolated and resolved subtle thundering-herd failures that collapsed the platform's load balancing under massive synchronized traffic spikes — a deep networking and distributed-systems problem to diagnose and fix — and built the data-collection and reporting pipeline around the voice-bot product that enabled epidemiological COVID contact tracing
 
 ### [Scribd](https://www.scribd.com) | Principal DevSecOps Engineer | 2018 - 2020
 
-- Founded and led Scribd's first Security Team, transforming security posture and establishing security-first culture for platform serving millions of users globally
-
-- Built scalable SIEM system from scratch handling petabytes of log data with real-time threat detection, providing self-service analytics enabling anyone in the company to answer "What's going on?" with worldwide CDN visibility
-
-- Implemented enterprise-grade WAF using ModSecurity protecting global user base while maintaining 99.99% availability
-
-- Created Managed Secrets system providing YAML interface on Hashicorp Vault, enabling developers to define secrets without accessing production values — released as open source with community adoption
-
-- Designed Kubernetes clusters with native tooling connecting application workloads to Fastly CDN caches, achieving 99% cache hit rate and 50% bandwidth cost reduction
+- Founded and led Scribd's first Security Team for a platform serving millions; built a petabyte-scale SIEM with company-wide self-service analytics; implemented an enterprise ModSecurity WAF at 99.99% availability; stood up the company's first bare-metal Kubernetes; created Managed Secrets (open-source self-service developer platform for provisioning secrets they could define, but never access in production)
 
 ### [Stitch Fix](https://www.stitchfix.com) | Sr. DevOps/SRE | 2017
 
-- Built Identity and Access System for Algorithms & Analytics department providing secure access to all resources — system maintained 100% uptime during company's third-party SSO breach when vendor went down
-
-- Enabled AWS IAM Role/STS credentials on developer laptops without code alteration of Amazon SDK, providing passwordless authentication with zero credential leaks
+- Built an Identity and Access System that held 100% uptime during the company's third-party SSO breach, plus passwordless AWS IAM Role/STS credentials on developer laptops with zero credential leaks
 
 ### [Apple](https://www.apple.com/apple-pay) | Lead DevOps Engineer | 2015 - 2017
 
-- Led Apple Pay DevOps team in implementing modern administration and audit pattern, achieving first hardware ownership by Apple Pay in Apple's history through collaboration between Security, Audit, and Engineering
+- Designed and built the Apple Pay command-and-control infrastructure from the ground up — it facilitated the Apple Pay China launch (Feb 2016 — 38M+ cards in 12 hours) with zero downtime, on a live payment platform supporting millions of daily transactions — and enabled full end-to-end Apple Pay testing on any engineer's laptop (a first) via Chef, Docker, and a custom Java container-orchestrator
 
-- Designed and implemented first automated test-driven CI/CD system for Apple Pay with dynamic environment creation per pull request, enabling rapid safe deployments with zero deployment-related outages during tenure
-
-- Architected command and control infrastructure managing 30,000 servers worldwide, orchestrating China launch with zero downtime throughout critical 2015-2017 period
-
-- Provided infrastructure and DevOps support for Apple Pay payment processing systems handling millions of daily transactions, maintaining PCI DSS compliant infrastructure with sub-second performance targets
-
-- Created private OpenStack cloud from unused hardware achieving 100x acceleration of build and test cycle, overcoming datacenter space limitations and cloud usage restrictions
-
-- Designed OpenStack deployment with security-first architecture so secure that Apple's security teams couldn't penetrate until protections were stood down — told "that was a first" at Apple
+- Re-engineered Apple Pay's ~30,000 bare-metal servers off a home-rolled user-space Puppet package-manager — built solely to avoid running as root, and a stack Apple had spent 18 months finding engineers who could even unwind — onto standard best-practice Chef with zero downtime; won the entrenched no-root policy by proving to Security and Audit, each certain the other would veto it, that their own controls were blind to the user-space where the real work happened — aligning three organizations on one system that finally produced truthful data
 
 ### [TekSystems](https://www.teksystems.com) | Sr. DevOps Consultant | 2014 - 2015
 
-- Built static code analysis tools using Antlr to parse Puppet DSL for Governance, Risk Management, and Compliance (GRC), enabling pre-merge compliance validation and eliminating entire class of compliance violations
-
-- Designed auto-scaling Continuous Delivery environment for educational testing platform, migrating multiple applications from proprietary systems to open source and reducing deployment time from weeks to hours
-
-- Developed and taught internal DevOps curriculum covering technology, disciplines, and cultural transformation
+- Built static code-analysis tooling (ANTLR/Puppet DSL) for Governance, Risk, and Compliance, enabling pre-merge compliance validation and eliminating an entire class of violations; designed an auto-scaling Continuous Delivery environment for an educational-testing platform and taught an internal DevOps curriculum
 
 ### [U.S. Bank](https://www.usbank.com) | Security Architect, Application Architect | 2007 - 2014
 
-- Solely developed and managed Web Application Firewalls for entire U.S. Bank over 5 years with team of two, achieving zero breaches while maintaining PCI DSS and OWASP Top Ten compliance — organization trusted "WAF policy for all of US Bank boiled down to: Nik says so"
+- Solely architected and ran the entire bank's web-perimeter security over 5 years with a team of two — zero breaches, PCI DSS and OWASP compliant; built the Encryption Key Management service (Luna HSMs, PKI) that replaced a ~$1.5M vendor solution and remains in production 15+ years later; and led quarterly site-to-site DR failovers between data centers under banking regulatory oversight
 
-- Developed Encryption Key management and distribution service saving over $1M compared to vendor bids, still in production 15+ years later supporting multiple countries with friendly UI for non-technical users
-
-- Designed Credit Card PAN Encryption and Tokenization System for Merchant Acquiring with scalable, highly available architecture protecting millions of transactions with zero PAN data breaches
+- Built from the ground up the LAMP stack running the bank's credit-card-processing applications — leading their migration in-house and introducing Linux and open source to an organization that had none; when Heartbleed hit, rebuilt the entire stack from scratch in under half a day, remotely on a day off, patched and deploy-ready for the on-call teams by end of day
 
 ## Skills
 
-**Languages:** Golang, Bash, Perl, Python, Ruby, Java, Groovy, JavaScript, TypeScript
+**Leadership:** Engineering, platform & security org leadership, technology strategy, executive & board partnership, team building & mentoring, hiring/onboarding systems, engineering standards, KPI/DORA delivery measurement, capital efficiency, technical training
 
-**Cloud & Infrastructure:** AWS, GCP, Azure, OpenStack, Terraform, Multi-cloud Architecture
+**SRE & Reliability:** Production-readiness standards, SLIs/SLOs & error budgets, on-call, disaster recovery (RPO/RTO), capacity & performance, self-healing/resilience, MTTR/MTTD reduction
 
-**Kubernetes:** EKS, AKS, Rancher, Kubeadm, Talos, Operator Framework, Helm, Kustomize, Replicated, Jsonnet
+**Incident Response:** Incident Management System (IMS, certified — Blackrock 3 Partners), on-call & escalation, major-incident/forensic response, post-incident review, AI-assisted triage & automated remediation, resilience game days
 
-**CI/CD:** Jenkins, GitHub Actions, FluxCD, ArgoCD, Tekton, TeamCity, Travis, CircleCI
+**QA & Testing:** Automated testing program design, unit/integration/acceptance testing, TDD, BDD, continuous acceptance testing, test-driven infrastructure, quality gates, compliance-as-code / evidence-as-test-output, QA function establishment
 
-**Databases:** PostgreSQL, MySQL, Redis, Clickhouse, TimescaleDB, DynamoDB, GraphQL, Oracle, CNPG
+**Observability:** Prometheus, Thanos, Grafana, Loki, Tempo, OpenTelemetry, federated multi-cluster monitoring, DORA metrics, observability literacy & standards
 
-**Networking:** TCP/IP, DNS, iptables, VPC Architecture, NAT, Network Segmentation, Load Balancers (ALB/NLB), CDN (Fastly, Cloudfront), Istio, Envoy, Nginx, HAProxy, Consul, Ingress Controllers, Contour
+**Cloud, Kubernetes & GitOps:** AWS, GCP, Azure, OpenStack, bare-metal; EKS/AKS/Talos/kubeadm, Operators, Helm, Kustomize, Jsonnet, Cilium/eBPF; Terraform, Crossplane, FluxCD, ArgoCD, strict GitOps; CI/CD (Jenkins, GitHub Actions, Tekton)
 
-**Security:** WAF (ModSecurity, AWS WAF), SIEM, OWASP, PCI DSS, FedRAMP, Zero-Trust Architecture, Vault, Secrets Management, Encryption/Tokenization, IAM/RBAC, OIDC, SAML, JWT, PKI, OpenSSL, HSMs, Incident Response, Threat Detection
+**Security & Compliance:** WAF (ModSecurity, AWS WAF), SIEM, OWASP, PCI DSS, FedRAMP, SOC 2, HIPAA, Zero-Trust, Vault, encryption/tokenization, KMS/HSMs, IAM/RBAC, OIDC, SAML, JWT, PKI, incident response
 
-**Observability:** Prometheus, AlertManager, Grafana, Loki, Thanos, Fluentd, Fluent-bit, ElasticSearch, Logstash, Kibana, CloudWatch, Splunk, DataDog
+**Data, Messaging & AI:** PostgreSQL/CNPG, MySQL, Redis, ClickHouse, TimescaleDB, DynamoDB, GraphQL; Temporal (self-hosted durable workflows), Kafka/Strimzi, event-driven architecture; RAG, Model Context Protocol (MCP), LLM/agent APIs, agentic tooling, anti-hallucination pipelines
 
-**AI Agents:** Claude, Claude Code, GPT
+**Languages:** Go, Python, Bash, Perl, Ruby, Java, Groovy, JavaScript, TypeScript
 
 ## Open Source Projects
+
+Author of 50+ open-source projects across [github.com/nikogura](https://github.com/nikogura) and [github.com/katn-solutions](https://github.com/katn-solutions). Highlights:
 
 - [Dynamic Binary Toolkit (DBT)](https://github.com/nikogura/dynamic-binary-toolkit) — Self-updating signed binary distribution system. Listed in [Awesome-Go](https://github.com/avelino/awesome-go).
 - [Gomason](https://github.com/nikogura/gomason) — Clean-room CI testing locally. Listed in [Awesome-Go](https://github.com/avelino/awesome-go).
