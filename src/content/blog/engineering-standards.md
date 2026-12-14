@@ -130,7 +130,7 @@ We recommend use of the `namedreturns` linter. This is a custom linter, not incl
 Code should be self-documenting and clear.  Named returns go a long way towards achieving this goal.
 
 - Repository: `github.com/nikogura/namedreturns`
-- Install: `go install github.com/nikogura/namedreturns@latest`
+- Install: `go install github.com/nikogura/namedreturns@v0.2.3`
 - All code must use named returns (except generated code)
 - Test code must comply (`-test=true` flag, which is the default)
 

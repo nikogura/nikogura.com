@@ -116,12 +116,12 @@ jobs:
       run: make test
 
     - name: Install namedreturns
-      run: go install github.com/nikogura/namedreturns@latest
+      run: go install github.com/nikogura/namedreturns@v0.2.3
 
     - name: golangci-lint
       uses: golangci/golangci-lint-action@v8
       with:
-        version: latest
+        version: v2.16.0
 
     - name: Lint Checks
       run: make lint
@@ -269,7 +269,7 @@ test:
 **Step 1: Install namedreturns**
 ```yaml
 - name: Install namedreturns
-  run: go install github.com/nikogura/namedreturns@latest
+  run: go install github.com/nikogura/namedreturns@v0.2.3
 ```
 
 **Step 2: Run golangci-lint action**
@@ -277,7 +277,7 @@ test:
 - name: golangci-lint
   uses: golangci/golangci-lint-action@v8
   with:
-    version: latest
+    version: v2.16.0
 ```
 
 **Step 3: Run custom lint target**
@@ -649,7 +649,7 @@ git push origin :refs/tags/v1.2.3
 **Solution**: Check step logs, ensure:
 ```yaml
 - name: Install namedreturns
-  run: go install github.com/nikogura/namedreturns@latest
+  run: go install github.com/nikogura/namedreturns@v0.2.3
 ```
 
 ---
