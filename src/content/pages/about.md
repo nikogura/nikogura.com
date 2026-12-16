@@ -9,7 +9,7 @@ seo:
 
 *(I'll find a way, or I'll make one.)*
 
-I'm Nik Ogura -- a distinguished engineer, CIO, and infrastructure architect based in San Diego County. I build secure, scalable platforms and the teams that run them. My career spans nearly two decades of designing and operating systems at the intersection of infrastructure, security, and software delivery.
+I'm Nik Ogura -- a distinguished engineer, CIO, and infrastructure architect based in San Diego County. I build secure, scalable platforms and the teams that run them. My career spans 28 years of designing and operating systems at the intersection of infrastructure, security, and software delivery.
 
 ## KATN Solutions
 
@@ -21,7 +21,7 @@ My core expertise is in distributed systems and open source. I've been building 
 
 ## Career Highlights
 
-At **Terrace**, I was elevated from Director of Cloud Infrastructure and Security to CIO and Head of Engineering, where I re-architected the entire platform from database to front-end, cutting latencies from 600ms to microseconds and scaling data handling by over 100x. I launched the flagship product in under three months.
+At **Terrace**, I was promoted from Director of Infrastructure and Security to CIO and Head of Engineering, where I re-architected the entire platform from database to front-end, cutting the server-side time to answer a trading pair from 20 minutes to as little as a microsecond and scaling data handling by over 100x. I launched the flagship product in under three months.
 
 At **AWS**, I worked on FedRamp compliance automation for Amazon Global Accelerator and developed Kubernetes Operators for the Web Application Firewall.
 

@@ -2,12 +2,12 @@
 title: Resume
 seo:
   title: Nik Ogura - Resume
-  description: Executive engineering leader and hands-on builder with 27+ years in platform engineering, security, and infrastructure automation.
+  description: Distinguished engineer, CIO, and hands-on builder with 28+ years in platform engineering, security, and infrastructure automation.
 ---
 
 ## Professional Summary
 
-- **Executive engineering leader and hands-on builder — Director of Infrastructure and Security, promoted to CIO, and Founder of [KATN Solutions](https://katn-solutions.io) — with 27+ years in technology**, across fintech, cryptocurrency, healthcare, and financial services. Built and led infrastructure, platform, security, SRE and DevOps organizations while staying credible in the code, the dashboards, the incident channels, and the test suites.
+- **Distinguished engineer, executive engineering leader, and hands-on builder — Director of Infrastructure and Security, promoted to CIO, and Founder of [KATN Solutions](https://katn-solutions.io) — with 28+ years in technology**, across fintech, cryptocurrency, healthcare, and financial services. Built and led infrastructure, platform, security, SRE and DevOps organizations while staying credible in the code, the dashboards, the incident channels, and the test suites.
 
 - **Platform & Cloud Architecture** — multi-cloud Kubernetes across AWS, GCP, Azure, and bare-metal, built on deterministic GitOps as a repeatable standard. Built bare-metal Kubernetes from the hardware up — reconciled fleet-wide from a cloud control plane — and a private OpenStack cloud for Apple on bare metal. Drove capital efficiency eliminating $1.2M+ in annual recurring costs and a 76% infrastructure cost reduction — enterprise-grade capability on a startup budget.
 
@@ -15,7 +15,7 @@ seo:
 
 - **Quality & Delivery Engineering** — designed and taught automated testing programs (unit, integration, acceptance, TDD, BDD) and established continuous acceptance testing that proves the running system matches intent. Built AI-assisted diagnostics cutting MTTR 85% and DORA delivery metrics that replace subjective debate with evidence.
 
-- **Engineering Standards & Discipline** — authored the standards organizations run on: coding standards across multiple languages, Kubernetes and GitOps, documentation, and security and third-party-risk frameworks — for both human engineers and the AI coding agents now writing production code. Wrote custom linters that enforce them, published canonical engineering and documentation standards, and author the 55+-article [engineering blog](/blog) on this very site — GitOps, observability, incident management, security, supply-chain integrity, Go design, testing discipline, hiring, and engineering culture, distilled from 27 years of practice.
+- **Engineering Standards & Discipline** — authored the standards organizations run on: coding standards across multiple languages, Kubernetes and GitOps, documentation, and security and third-party-risk frameworks — for both human engineers and the AI coding agents now writing production code. Wrote custom linters that enforce them, published canonical engineering and documentation standards, and author the 60+-article [engineering blog](/blog) on this very site — GitOps, observability, incident management, security, supply-chain integrity, Go design, testing discipline, hiring, and engineering culture, distilled from 28 years of practice.
 
 - **Security & Compliance** — founded security teams, ran U.S. Bank's web-perimeter security over five years with zero breaches, and automated the FedRAMP compliance that qualified an AWS service for U.S. federal government use. Built the controls hands-on — HashiCorp Vault, KMS/HSM key management, PKI, Zero-Trust, and passwordless identity — and treated SOC 2, PCI, FedRAMP, and HIPAA as one compliance-as-code discipline where audit evidence is generated automatically by continuous tests, not hand-assembled at audit time.
 
@@ -25,7 +25,7 @@ seo:
 
 ## Experience
 
-### [KATN Solutions](https://katn-solutions.io) | Founder & Principal Consultant | Mar 2025 - Present
+### [KATN Solutions](https://katn-solutions.io) | Distinguished Engineer & Founder | Mar 2025 - Present
 
 - Founded an infrastructure, security, and DevOps consulting practice; lead an enterprise client's SRE and Release Engineering teams in a dual-director engagement — managing both teams, leading incident command, and fielding the largest single share of frontline SRE support — while owning SRE, release engineering, DevOps, and infrastructure across a hybrid multi-cloud and bare-metal platform, hands-on
 
@@ -43,7 +43,7 @@ seo:
 
 - Operate a parallel-agent delivery model — ~5–6 AI agents running concurrently, every workday, across platform build, migration, code review, incident forensics, and documentation — compounding to on the order of ~139 agent-session-hours of work per calendar day (concurrent session-time, not wall-clock), multiplying one operator's throughput to a team's — borne out on the delivery side: one 8-month window shipped scope an external consulting shop would staff at 4–6 engineers, concurrent with managing two teams, incident command, and frontline support
 
-### [Terrace](https://app.terrace.fi) | Director of Infrastructure and Security, promoted to CIO | Jun 2023 - Mar 2025
+### [Terrace](https://app.terrace.fi) | Director of Infrastructure and Security, Promoted to CIO | Jun 2023 - Mar 2025
 
 - Briefed the board of directors on security posture and readiness — articulating what was in place, what was still needed, and the cost/benefit and limits of each option so non-technical directors could make informed risk decisions — and surfaced the absence of a QA function and its downstream impact on quality, release readiness, and security so the board could fund remediation
 
