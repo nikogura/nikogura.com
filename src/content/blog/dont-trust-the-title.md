@@ -29,7 +29,7 @@ One disclaimer first, because it matters. This is not a claim about *code*. I am
 
 ## What "Distinguished" Actually Measures
 
-It helps to know what the ladder is even measuring, because it isn't what most people think.
+It helps to know what the ladder of engineering roles is even measuring, because it isn't what most people think.
 
 The industry's own writing on this is consistent once you read it. Will Larson's work on staff-plus engineering defines the higher rungs by **scope** — the breadth or depth of what you're trusted to own, a team, an area, a whole gnarly problem — not by how much you know. The [levels.fyi framework](https://www.levels.fyi/blog/swe-level-framework.html) puts it plainly at the top: a Distinguished Engineer is everything a Principal is, *plus* work that affects the whole company or the broader industry; a Fellow leads an entire domain. Both are explicitly rare.
 
