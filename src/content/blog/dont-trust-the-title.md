@@ -13,7 +13,7 @@ I got an interview once because one of my martial arts students mentioned, over 
 
 I laughed and told him the truth: "I knew *that* answer. Doesn't mean I know the rest.  Besides, I live my life barefoot in my pajamas and I basically hit people for money.  Why would I want to chage that?"
 
-Eventually, the kung fu market got tight, so I called him back saying "Remember when you said I could do this professionally?  I think I need to.". He got me the interview at U.S. Bank. I showed up to the interview in kung fu pants, a fanny pack, and curly brown hair falling in ringlets past my shoulders. I looked like exactly the candidate a dress code — or a résumé screen — exists to filter out. They hired me anyway, because the conversation was about reasoning instead of wardrobe.
+Eventually, the kung fu market got tight, so I called him back saying "Remember when you said I could do this professionally?  I think I need to.". He got me the interview at U.S. Bank. I showed up in kung fu pants, a fanny pack, and curly brown hair falling in ringlets past my shoulders. I looked like exactly the candidate a dress code — or a résumé screen — exists to filter out. They hired me anyway, because the conversation was about reasoning instead of wardrobe.
 
 That line to my student is the most honest thing I've ever said in my career, and it's the whole posture of this essay. I'm about to make a large claim about myself. I'm not going to ask you to take it on faith. I'm going to hand you the answer *and* tell you which parts I can prove, which parts you'll have to take on some trust, and exactly where the line between them sits. Because that's the job.
 
