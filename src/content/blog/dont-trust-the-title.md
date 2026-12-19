@@ -11,7 +11,7 @@ isFeatured: false
 
 ## Don't Trust the Title
 
-I got the interview because one of my martial arts students mentioned, over the mat, that his team had "this really wild problem." He started describing it, and before he finished I told him it was mod_perl — the interpreter stays resident in memory between requests instead of forking a fresh process and starting clean the way CGI does, so state was leaking across requests that everyone assumed were isolated. He went quiet. Then he said, "Dude, you could do this for a living. We have ten people with years in Perl, and it took us a week to find that."
+I got an interview once because one of my martial arts students mentioned, over the mat, that his team had "this really wild problem." He started describing it, and before he finished I told him it was mod_perl — the interpreter stays resident in memory between requests instead of forking a fresh process and starting clean the way CGI does, so state was leaking across requests that everyone assumed were isolated. He went quiet. Then he said, "Dude, you could do this for a living. We have ten people with years in Perl, and it took us a week to find that."
 
 I laughed and told him the truth: "I knew *that* answer. Doesn't mean I know the rest."
 
