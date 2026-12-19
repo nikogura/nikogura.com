@@ -1,0 +1,13 @@
+# https://nikogura.com/robots.txt
+# Everything here is meant to be read — by people, crawlers, and models alike.
+
+User-agent: *
+Allow: /
+
+# Machine-readable maps of this site:
+#   /sitemap-index.xml  — every page, for search crawlers
+#   /rss.xml            — the writing, as a feed
+#   /llms.txt           — a curated index for language models (llmstxt.org)
+#   /llms-full.txt      — the full text of every post, inlined, in one file
+
+Sitemap: https://nikogura.com/sitemap-index.xml
