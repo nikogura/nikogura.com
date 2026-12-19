@@ -9,13 +9,11 @@ tags:
 isFeatured: false
 ---
 
-## Don't Trust the Title
+I got an interview once because one of my martial arts students mentioned, over the phone, that his team had "this really wild problem." He started describing it, and before he finished I told him it was mod_perl — the interpreter stays resident in memory between requests instead of forking a fresh process and starting clean the way CGI does, so state was leaking across requests that everyone assumed were isolated. He went quiet. Then he said, "Dude, you could do this for a living. We have ten people with years in Perl, and it took us a week to find that."
 
-I got an interview once because one of my martial arts students mentioned, over the mat, that his team had "this really wild problem." He started describing it, and before he finished I told him it was mod_perl — the interpreter stays resident in memory between requests instead of forking a fresh process and starting clean the way CGI does, so state was leaking across requests that everyone assumed were isolated. He went quiet. Then he said, "Dude, you could do this for a living. We have ten people with years in Perl, and it took us a week to find that."
+I laughed and told him the truth: "I knew *that* answer. Doesn't mean I know the rest.  Besides, I live my life barefoot in my pajamas and I basically hit people for money.  Why would I want to chage that?"
 
-I laughed and told him the truth: "I knew *that* answer. Doesn't mean I know the rest."
-
-Eventually, the kung fu market got tight, so I applied to work with him at U.S. Bank. I showed up to the interview in kung fu pants, a fanny pack, and curly brown hair falling in ringlets past my shoulders. I looked like exactly the candidate a dress code — or a résumé screen — exists to filter out. They hired me anyway, because the conversation was about reasoning instead of wardrobe.
+Eventually, the kung fu market got tight, so I called him back saying "Remember when you said I could do this professionally?  I think I need to.". He got me the interview at U.S. Bank. I showed up to the interview in kung fu pants, a fanny pack, and curly brown hair falling in ringlets past my shoulders. I looked like exactly the candidate a dress code — or a résumé screen — exists to filter out. They hired me anyway, because the conversation was about reasoning instead of wardrobe.
 
 That line to my student is the most honest thing I've ever said in my career, and it's the whole posture of this essay. I'm about to make a large claim about myself. I'm not going to ask you to take it on faith. I'm going to hand you the answer *and* tell you which parts I can prove, which parts you'll have to take on some trust, and exactly where the line between them sits. Because that's the job.
 
