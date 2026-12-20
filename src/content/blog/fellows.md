@@ -1,7 +1,7 @@
 ---
 title: "Fellows"
 excerpt: "The largest engineering organizations keep a title above Principal and Distinguished that almost nobody holds — not a management rank, but the field's admission that one person sees further than the org chart can say. I have been privileged to know five of the genuine article. One of them designed the tooling behind every aluminum can on Earth, worked out how to shrink a coal plant to the size of a house, and got nothing for it — because being right was never the thing that moved the world. Incentives were."
-publishDate: 'Dec 20 2026'
+publishDate: 'Dec 22 2026'
 tags:
   - People
   - Culture
