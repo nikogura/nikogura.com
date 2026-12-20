@@ -1,7 +1,7 @@
 ---
 title: "Incident-Driven Development"
 excerpt: "TDD lets tests define what the code must do. BDD lets behavior define it in the language of the business. Incident-Driven Development lets production define it — because an incident is the one signal an organization cannot pretend it never saw. You do not choose the work; the pager does. This is a how-to for using incidents to drive the fixes that planning meetings keep deferring."
-publishDate: 'Dec 20 2026'
+publishDate: 'Dec 21 2026'
 tags:
   - Incident Response
   - Security
