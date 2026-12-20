@@ -10,7 +10,7 @@ tags:
 isFeatured: false
 ---
 
-Jesse Robbins once told me, about getting an organization to adopt incident management, that you have to lean into the opportunities for change — that you leverage incidents as they arrive. Robbins would know. He carried the fire service's Incident Command System into web operations, built GameDay at Amazon to start incidents on purpose, and spent a career on a single observation: the only moment an organization is genuinely paying attention is the moment something is on fire. The rest of the time, attention is a thing you request in a backlog grooming meeting and do not get.
+[Jesse Robbins](https://jesserobbins.com) once told me, about getting an organization to adopt incident management, that you have to lean into the opportunities for change — that you leverage incidents as they arrive. Robbins would know. He carried the fire service's Incident Command System into web operations, built GameDay at Amazon to start incidents on purpose, and spent a career on a single observation: the only moment an organization is genuinely paying attention is the moment something is on fire. The rest of the time, attention is a thing you request in a backlog grooming meeting and do not get.
 
 That advice is a whole technique compressed into a sentence, and this is a how-to for running it on purpose. When you cannot win the argument to prevent a problem — when the fix keeps losing its slot to other priorities, meeting after meeting — you stop trying to win the argument before the fire and start letting the fires make the argument for you. What follows is the method, step by step. It is the next discipline after Test-Driven Development and Behavior-Driven Development, the two we already trust.
 
