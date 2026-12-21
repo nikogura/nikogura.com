@@ -3,6 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  // Honor the site's theme picker (localStorage.theme), set by theme-toggle.js
+  // across the rest of nikogura.com. When unset, fall through to the
+  // prefers-color-scheme media query below, matching the site's system default.
+  try {
+    var t = localStorage.getItem('theme');
+    if (t === 'dark' || t === 'light') {
+      document.documentElement.setAttribute('data-theme', t);
+    }
+  } catch (e) {}
+</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2288%22>🛡️</text></svg>">
 <title>The Balanced Org — Offense, Defense, and the Tension Between</title>
 <style>
