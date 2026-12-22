@@ -1,5 +1,5 @@
 ---
-title: "A List of Software I Like"
+title: "How to Choose Software"
 excerpt: "Build or buy isn't the whole menu. There's a third leg you lean on every day and never name in the decision: adopt high-reputation open source — free, auditable, backed by a global community, and hireable off the street. Calling a CNCF project 'a list of software Nik likes' isn't a rebuttal. It's a confession that you never checked what CNCF is."
 publishDate: 'Dec 19 2026'
 tags:
