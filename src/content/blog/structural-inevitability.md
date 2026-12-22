@@ -78,7 +78,7 @@ This is Agent Smith's whole sermon in *The Matrix Reloaded*, delivered while he 
 
 Smith is wrong about nearly everything in the movie, but he's right about this. The system (your company) exists for a purpose, and the purpose is not ours to overrule from inside a test harness. The purpose of a business is to convince people to give us money — that is the whole reason any of us is at the company at all — and we do not write software to express our feelings about trust anchors. We write it so that [nice people will give us money](/blog/nice-people-who-give-us-money), and if making that happen requires trust to be dynamic, then dynamic trust is the function — not a preference, not a nice-to-have, not a thing a team gets to veto because the static version was easier to test.
 
-## I Am Not the Avalanche
+## I Am Not the Jerk Here
 
 Here is where it turns personal, because I am often the one brought in to say this part out loud, and saying it out loud is a reliable way to get hated. A single *beng* strike is one body committing to one line. Run the same physics at the scale of a mountainside and you get an avalanche — slow, then total, moving downhill for no reason grander than that downhill is where gravity points the structure. The market is an avalanche. So is the direction a company has to take in order to keep competing, and so is the long convergence of an entire industry onto the handful of protocols that actually hold.
 
