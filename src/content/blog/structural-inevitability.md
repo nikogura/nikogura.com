@@ -104,5 +104,5 @@ It is the same lesson I keep meeting everywhere else, and I have long since stop
 
 The only thing you ever truly decide is whether you meet it standing up, with a plan — or whether you meet it later, out on the tracks, listening to the train bearing down upon you.  
 
-Skipping the appointment was, alas, never an option.
+Skipping the appointment was, alas, never an option.  It was, as they say, inevitable.
 
