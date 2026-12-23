@@ -46,7 +46,7 @@ Standing comes first. In Hsingyi you hold San Ti Shi, the three-body posture, fo
 
 It is the same with a young bird of prey. You do not begin with free flight. You begin with the bird learning to stand on the glove, to trust it, to eat on the glove and nowhere else, and only much later does it leave the hand, climb, and come home on its own. Mr. Miyagi said it to Daniel in the clipped way that made it stick: "First learn stand, then learn fly. Nature rule, Daniel-san, not mine." That order is older than any of us, and nature does not take appeals.
 
-Companies violate that rule constantly, and always in the same direction: they want to start construction on the tenth floor and pour the foundation afterward, or never. They want the capability before the thing beneath it — the dashboard before the telemetry, the attestation before the controls, the single sign-on before anyone has agreed what identity even is. The building does not care how badly you want to be standing on the tenth floor. There is no tenth floor until there is a first one, and gravity is not negotiating that with you.
+Companies violate that rule constantly, and always in the same direction: they want to start construction on the tenth floor and pour the foundation afterward, or never. They want the capability before the thing beneath it — the dashboard before the telemetry, the attestation before the controls, the single sign-on before anyone has spent the time to understand what identity actually *is*, and how much work has already gone into defining it. The building does not care how badly you want to be standing on the tenth floor. There is no tenth floor until there is a first one, and gravity is not negotiating that with you.
 
 ## Eighteen Months of SAML
 
