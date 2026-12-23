@@ -88,7 +88,7 @@ The hardest version of the work is the company that calls me in precisely becaus
 
 ## The Sound of Inevitability
 
-Every one of these — the SAML that never shipped, the service that was OAuth2 in name only, the trust model frozen in place against a business that had already moved — is the same figure standing on the same tracks. Which brings me, finally, back to the older Agent Smith, the one in the subway in the first film, holding Neo by the collar while a train bears down on them both:
+Every one of these — the SAML that never shipped, the service that was OAuth2 in name only, the trust model frozen in place against a business that had already moved — is a figure standing on the tracks before an oncoming train — or a person standing under a mountain looking up as the rocks begin to fall — pick your metaphor.  Which brings me, finally, back to the older Agent Smith, the one in the subway in the first film, holding Neo by the collar while a train bears down on them both:
 
 > Do you hear that, Mr. Anderson? That is the sound of inevitability. It is the sound of your death.
 
