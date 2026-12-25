@@ -64,9 +64,7 @@ The trouble is that the business had already decided it needed dynamic systems â
 
 This is Agent Smith's whole sermon in *The Matrix Reloaded*, delivered while he multiplies himself to drown Neo in copies:
 
-> We're not here because we're free.  We're here because we're not free.
->
-> There's no escaping reason, no denying purpose. Because, as we both know, without purpose, we would not exist.
+> We're not here because we're free.  We're here because we're not free. There's no escaping reason, no denying purpose. Because, as we both know, without purpose, we would not exist.
 >
 > It is purpose that created us,\
 > Purpose that connects us,\
