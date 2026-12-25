@@ -30,7 +30,7 @@ Here is the part that bends the mind. You cannot make the first true flat by cop
 
 When the effort is finally done, here is what you are holding: a rock. A big, heavy, *true* hunk of rock — magnificently worked and precise beyond what your eye can easily perceive, but a rock nonetheless. It is a derived thing, not the result of some authority, and a whole discipline of measurement stands on top of it. Everything that claims to be true in that shop gets laid on the plate and checked against something that earned its flatness the only way flatness can be earned. The reference cannot be eyeballed into being, and it cannot be bought in a hurry at the end. It has to be lapped out of the structure the long way, three plates against each other, until the logic leaves nothing else possible.
 
-## A Bigger Hammer Was Never the Trick
+## It's Not The Size Of The Hammer
 
 I learned the human version of this from Bob Hughes, a machinist I have [written about at length](/blog/fellows). I used to haul my beater cars into his South Minneapolis shop to thaw out of the Minnesota cold, and somewhere in the middle of me swearing at a rusted, seized-on part, Bob would wander over with a Miller Lite in one hand and a Camel going in the other, consider the mess for a sip and a couple of drags, rummage in a toolbox, come back with a big friggin' hammer, and tap the stuck part exactly once, at exactly the right point. It would come free with a ringing *PING*, and he would shuffle back to his drafting board.
 
