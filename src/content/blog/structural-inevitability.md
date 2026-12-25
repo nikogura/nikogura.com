@@ -74,7 +74,7 @@ This is Agent Smith's whole sermon in *The Matrix Reloaded*, delivered while he 
 > It is purpose that defines us,\
 > Purpose that binds us.
 
-Smith is wrong about nearly everything in the movie, but he's right about this. The system (your company) exists for a purpose, and the purpose is not ours to overrule from inside a test harness. The purpose of a business is to convince people to give us money — our purpose is to help the company achieve it's purpose — and we do not write software to express our feelings about trust anchors. We write it so that [nice people will give us money](/blog/nice-people-who-give-us-money), and if making that happen requires trust to be dynamic, then dynamic trust is the function — not a preference, not a nice-to-have, not a thing a team gets to veto because the static version was easier to test.
+Smith is wrong about nearly everything in the movie, but he's right about this. The system (your company) exists for a purpose, and the purpose is not ours to overrule from inside a test harness. The purpose of a business is to convince people to give us money — our purpose is to help the company achieve its purpose — and we do not write software to express our feelings about trust anchors. We write it so that [nice people will give us money](/blog/nice-people-who-give-us-money), and if making that happen requires trust to be dynamic, then dynamic trust is the function — not a preference, not a nice-to-have, not a thing a team gets to veto because the static version was easier to test.
 
 ## I Am Not the Jerk Here
 
