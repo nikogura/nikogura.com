@@ -1,6 +1,6 @@
 ---
 title: "Structural Inevitability"
-excerpt: "Some things are not matters of taste. A crushing fist in Hsingyi, a surface plate lapped flat from three rough rocks, the one spot where a seized bolt gives to a single tap — all of them are derived, not chosen, and all of them are the opposite of brute force. So is a federated identity system. Align yourself with the structure the problem already has and you get power that looks like grace; pretend the structure is not there and you get it anyway, on a schedule you do not set. That is the sound of inevitability."
+excerpt: "Some things are not matters of taste. Some things are going to happen because reality follows well known rules and what you think is a choice is downstream of an entire industry's momentum.  Align yourself with the structure a problem already has and you get power that looks like grace; pretend the structure is not there and you get the results you were fighting anyway. That is the sound of inevitability."
 publishDate: 'Dec 23 2026'
 tags:
   - Philosophy
