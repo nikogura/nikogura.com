@@ -13,7 +13,7 @@ Roy Boehm built the first Navy SEAL teams at the start of the 1960s, and the way
 
 One sailor just walked. He went the entire length of the pool along the bottom, rocks in hand, and climbed out the far end, nearly drowned, coughing up water. Boehm lit into him — was he too stupid to follow directions? The answer came back: "Sir, I can't swim." Boehm's reply, as I read it, was something close to "Hell, son, we'll *teach* you to swim. Welcome to the program."
 
-Read that again, because it is the whole thing. Boehm thought he was testing basic swimming ability. What he ended up being shown was pure heart — whether the man would make excuses or give up. The sailor who could not swim, who by any sane reading of the task should have panicked and quit, instead picked up the rocks and walked the bottom of a pool he had no business being at the bottom of — because those were the directions, and quitting was not in him. The men who swam beautifully and hauled themselves out when it got hard were not what Boehm needed. He needed what Marcinko called "Mark 1, Mod 0, non-quitter grunts".
+Read that again, because it is my whole point. Boehm thought he was testing basic swimming ability. What he ended up being shown was pure heart — whether the man would make excuses or give up. The sailor who could not swim, who by any sane reading of the task should have panicked and quit, instead picked up the rocks and walked the bottom of a pool he had no business being at the bottom of — because those were the directions, and quitting was not in him. The men who swam beautifully and hauled themselves out when it got hard were not what Boehm needed. He needed what Marcinko called "Mark 1, Mod 0, non-quitter grunts".
 
 ## Ability Is Way Down the List
 
