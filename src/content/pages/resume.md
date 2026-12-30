@@ -47,7 +47,7 @@ seo:
 
 - Briefed the board of directors on security posture and readiness — articulating what was in place, what was still needed, and the cost/benefit and limits of each option so non-technical directors could make informed risk decisions — and surfaced the absence of a QA function and its downstream impact on quality, release readiness, and security so the board could fund remediation
 
-- Designed the architecture, wrote the full application, and personally presented it to Bermuda's regulator for Terrace's digital-asset business license; the application was accepted with no issues raised
+- Designed the architecture and wrote the full application for Terrace's digital-asset business license in Bermuda; the application was accepted by the regulator with no issues raised
 
 - Designed and taught the organization's automated testing program (unit, integration, acceptance, TDD, BDD) and established continuous acceptance testing that distills "customer happiness" into a signal a computer can measure — verifying the contract (shape, types, content) continuously in production — and brought TDD and BDD discipline to infrastructure code, not just applications
 
