@@ -47,6 +47,8 @@ seo:
 
 - Briefed the board of directors on security posture and readiness — articulating what was in place, what was still needed, and the cost/benefit and limits of each option so non-technical directors could make informed risk decisions — and surfaced the absence of a QA function and its downstream impact on quality, release readiness, and security so the board could fund remediation
 
+- Designed the architecture, wrote the full application, and personally presented it to Bermuda's regulator for Terrace's digital-asset business license; the application was accepted with no issues raised
+
 - Designed and taught the organization's automated testing program (unit, integration, acceptance, TDD, BDD) and established continuous acceptance testing that distills "customer happiness" into a signal a computer can measure — verifying the contract (shape, types, content) continuously in production — and brought TDD and BDD discipline to infrastructure code, not just applications
 
 - Built AI-powered security and incident response (24/7 coverage, 80% less manual triage) on a federated multi-cluster observability platform processing 2M+ security events daily — 85% MTTR reduction, 60-80% of routine diagnostics automated — and led the company through a critical insider-threat incident that halted operations, directing forensic response and full recovery within hours with zero customer data loss
