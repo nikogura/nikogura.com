@@ -9,7 +9,7 @@ tags:
 isFeatured: false
 ---
 
-The number-one characteristic a leader has to have is integrity. Not vision, not charisma, not raw ability. Ability matters, but it is still far down the list — the same place it sits when I decide who to hire. A leader who is short on ability can be carried by a good team, and often is. A leader who is short on integrity poisons the team that would otherwise carry everyone.
+The number-one characteristic a leader has to have is integrity. Not vision, not charisma, not raw ability. Ability matters, but it is far down the list — the same place it sits when I decide who to hire. A leader who is short on ability can be carried by a good team, and often is. A leader who is short on integrity poisons the team that would otherwise carry everyone.
 
 Integrity, for a leader, is not an abstraction you admire on a values poster. It has a simple, brutal operational test: you do not ask anyone to do a thing you are not willing to do yourself. You lead from the front, and you never give up. That is the whole mechanism by which authority gets earned instead of merely assigned — a title puts people under you, and standing where you send them is what makes them follow.
 
