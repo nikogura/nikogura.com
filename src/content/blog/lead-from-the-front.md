@@ -57,4 +57,4 @@ It did not end well, for him or for the people depending on him. The decline ran
 
 ## What a Leader Is Owed
 
-In the last essay I said the devotion of people who will not quit is a gift, and also a challenge of which you yourself have to be worthy. This is what being worthy of it looks like, and it is not complicated, though it is never easy. You stand where you send them. You carry what you ask them to carry. You do not walk off the field while the fight is still on. Everything a leader is actually owed flows from those habits, and there are no substitutes.
+In [the last essay](/blog/hire-the-ones-who-wont-quit) I said the devotion of people who will not quit is a gift, and also a challenge of which you yourself have to be worthy. This is what being worthy of it looks like, and it is not complicated, though it is never easy. You stand where you send them. You carry what you ask them to carry. You do not walk off the field while the fight is still on. Everything a leader is actually owed flows from those habits, and there are no substitutes.

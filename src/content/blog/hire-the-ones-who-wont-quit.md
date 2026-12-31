@@ -45,4 +45,4 @@ Would I hire him again? You are damned right I would. Who wouldn't?
 
 That is the gift, and if you have any conscience at all it is also the warning. People who will not quit will not quit *on you*, either — they will burn themselves down to the ground before they let you down. The moment you understand that someone will do that for you, the math of leadership changes completely. If that is the devotion you are going to be offered, you had damned well better be worth it.
 
-Which is a different essay entirely.
+Which is [a different essay entirely](/blog/lead-from-the-front).
